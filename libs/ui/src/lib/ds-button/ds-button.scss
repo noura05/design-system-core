@@ -1,0 +1,16 @@
+.ds-button {
+  padding: 8px 16px;
+  border-radius: var(--ds-radius-sm);
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--ds-color-primary);
+  color: white;
+}
+
+.secondary {
+  background: var(--ds-color-on-primary);
+  color: black;
+}

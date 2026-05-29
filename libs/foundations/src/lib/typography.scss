@@ -1,0 +1,50 @@
+@use 'libs/foundations/src/lib/responsive.scss' as mixins;
+.ds-display-lg {
+  font-family: var(--ds-font-family-base);
+  font-size: 57px;
+  line-height: 64px;
+  font-weight: 700;
+}
+
+.ds-headline-md {
+  font-family: var(--ds-font-family-base);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+}
+
+.ds-body-md {
+  font-family: var(--ds-font-family-base);
+  font-size: var(--ds-font-size-md);
+  line-height: var(--ds-line-height-md);
+  font-weight: var(--ds-font-weight-regular);
+
+  @include mixins.ds-up(md) {
+    font-size: var(--ds-size-md);
+  }
+
+  @include mixins.ds-up(lg) {
+    font-size: var(--ds-size-lg);
+  }
+}
+
+.ds-title-lg {
+  font-family: var(--ds-font-family-base);
+  font-size: var(--ds-font-size-lg);
+  font-weight: var(--ds-font-weight-bold);
+
+  @include mixins.ds-up(md) {
+    font-size: var(--ds-size-md);
+  }
+
+  @include mixins.ds-up(lg) {
+    font-size: var(--ds-size-lg);
+  }
+}
+
+.ds-card{
+  background-color: var(--ds-card-bg);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-md);
+  width: fit-content;
+}

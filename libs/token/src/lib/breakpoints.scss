@@ -1,0 +1,15 @@
+// Breakpoints SCSS (responsive)
+$ds-breakpoint-xs: 0px;
+$ds-breakpoint-sm: 600px;
+$ds-breakpoint-md: 960px;
+$ds-breakpoint-lg: 1280px;
+$ds-breakpoint-xl: 1920px;
+
+// CSS variables
+:root {
+  --ds-breakpoint-xs: #{$ds-breakpoint-xs};
+  --ds-breakpoint-sm: #{$ds-breakpoint-sm};
+  --ds-breakpoint-md: #{$ds-breakpoint-md};
+  --ds-breakpoint-lg: #{$ds-breakpoint-lg};
+  --ds-breakpoint-xl: #{$ds-breakpoint-xl};
+}

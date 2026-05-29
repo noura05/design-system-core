@@ -1,2 +1,22 @@
-<app-nx-welcome></app-nx-welcome>
+<button (click)="toggle()">
+  {{ mode() === 'dark' ? '☀️ Light' : '🌙 Dark' }}
+</button>
+
+<h2 class="ds-title-lg">Hello Design System</h2>
+
+<p class="ds-body-md">
+  Senior Angular Developer / design system
+</p>
+
+<ds-button variant="primary">
+  Save
+</ds-button>
+
+
+
+<ds-button variant="secondary">
+  Cancel
+</ds-button>
+
+<ds-card [title]="'card use tokens exported from figma'"> <p> je suis entrain de faire un design system automatique </p></ds-card>
 <router-outlet></router-outlet>

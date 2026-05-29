@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+@use "libs/token/src/index.scss";
+@use "libs/foundations/src/lib/typography.scss";
+@use 'libs/theme/src/lib/theme-light.css';
+@use 'libs/theme/src/lib/theme-dark.css';
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  background: var(--color-background);
+  color: var(--color-text);
+
+  transition:
+          background-color 0.3s ease,
+          color 0.3s ease;
+}

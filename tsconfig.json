@@ -12,7 +12,11 @@
     "lib": ["es2020", "dom"],
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
-    "paths": {},
+    "baseUrl": ".",
+    "paths": {
+      "@ds/ui/button": ["libs/ui/src/index.ts"],
+      "@ds/token": ["libs/token/src/index.scss"]
+    },
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,

@@ -1,0 +1,31 @@
+$ds-primary: #6750a4;
+$ds-secondary: #ffffff;
+
+$ds-background-light: #ffffff;
+$ds-background-dark: #121212;
+
+$ds-card-gb: #f0fbdc;
+:root {
+
+  /* PRIMARY */
+  --ds-color-primary: #{$ds-primary};
+  --ds-color-on-primary: #ffffff;
+
+  /* BACKGROUND */
+  --ds-background-light: #{$ds-background-light};
+  --ds-background-dark: #{$ds-background-dark};
+
+  /* SURFACE */
+  --ds-color-surface: #fffbfe;
+  --ds-color-surface-container: #f3edf7;
+
+  /* TEXT */
+  --ds-color-text-primary: #1c1b1f;
+  --ds-color-text-secondary: #{$ds-secondary};
+
+  /* STATES */
+  --ds-color-error: #b3261e;
+
+  /* CARD */
+  --ds-card-bg: #{$ds-card-gb}
+}

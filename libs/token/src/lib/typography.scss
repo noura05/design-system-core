@@ -1,0 +1,31 @@
+$ds-font-family-base: 'Inter', sans-serif;
+
+/* FONT SIZES */
+$ds-font-size-xs: 12px;
+$ds-font-size-sm: 14px;
+$ds-font-size-md: 16px;
+$ds-font-size-lg: 20px;
+$ds-font-size-xl: 32px;
+
+/* LINE HEIGHTS */
+$ds-line-height-sm: 20px;
+$ds-line-height-md: 24px;
+$ds-line-height-lg: 40px;
+
+/* WEIGHTS */
+$ds-font-weight-regular: 400;
+$ds-font-weight-medium: 500;
+$ds-font-weight-bold: 700;
+
+:root {
+
+  --ds-font-family-base: #{$ds-font-family-base};
+
+  --ds-font-size-md: #{$ds-font-size-md};
+  --ds-font-size-lg: #{$ds-font-size-lg};
+
+  --ds-line-height-md: #{$ds-line-height-md};
+
+  --ds-font-weight-regular: #{$ds-font-weight-regular};
+  --ds-font-weight-bold: #{$ds-font-weight-bold};
+}

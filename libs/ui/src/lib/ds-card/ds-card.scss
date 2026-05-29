@@ -1,0 +1,21 @@
+.ds-card {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+
+  padding: var(--spacing-md);
+  box-shadow: none;
+}
+
+/* Title */
+mat-card-title {
+  font-size: var(--font-title);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Content */
+mat-card-content {
+  font-size: var(--font-text);
+  padding-top: var(--spacing-md);
+}

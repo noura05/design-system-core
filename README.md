@@ -99,3 +99,42 @@ And join the Nx community:
 - [Follow us on X](https://twitter.com/nxdevtools) or [LinkedIn](https://www.linkedin.com/company/nrwl)
 - [Our Youtube channel](https://www.youtube.com/@nxdevtools)
 - [Our blog](https://nx.dev/blog?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+
+
+
+Angular Design System — Theme Engine & Design Tokens
+ # Objectif
+
+Mise en place d’un système de Design System moderne dans un workspace Nx Angular, basé sur :
+
+Design Tokens
+CSS Variables
+Angular Signals
+Architecture scalable
+Runtime Theme Switching (Light / Dark) (sans rechargement de la page)
+Angular Material integration
+
+L’objectif est de centraliser le styling et permettre un theming dynamique et maintenable à grande échelle.
+
+# Stack technique
+Angular 21 
+Nx Workspace
+Angular Material
+SCSS
+Angular Signals
+Style Dictionary
+CSS Variables
+
+Les Design Tokens sont définis dans un fichier JSON puis transformés automatiquement via Style Dictionary.
+MAIS: j'ai fait les deux mode: en dure et via un token.json que je supose exporté depuis Figma
+
+# nx run design-system-core:build-tokens : cette commande permet de lancer la génération automatique les tokens ( on obtien deux nouveau fichier _token.scss et token.css)
+
+# Séparation des responsabilités
+Theme Store: Gestion de l’état réactif du thème via Signals.
+
+Theme Facade: API simplifiée utilisée par les composants UI.
+
+Theme Engine: Gestion des side effects : mise à jour du DOM
+                                         persistance localStorage
+                                         synchronisation des thèmes

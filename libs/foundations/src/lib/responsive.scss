@@ -1,0 +1,25 @@
+@use 'libs/token/src/lib/breakpoints' as bp;
+
+@mixin ds-up($breakpoint) {
+  @if $breakpoint == sm {
+    @media (min-width: bp.$ds-breakpoint-sm) { @content; }
+  } @else if $breakpoint == md {
+    @media (min-width: bp.$ds-breakpoint-md) { @content; }
+  } @else if $breakpoint == lg {
+    @media (min-width: bp.$ds-breakpoint-lg) { @content; }
+  } @else if $breakpoint == xl {
+    @media (min-width: bp.$ds-breakpoint-xl) { @content; }
+  }
+}
+
+@mixin ds-down($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: bp.$ds-breakpoint-sm - 1px) { @content; }
+  } @else if $breakpoint == md {
+    @media (max-width: bp.$ds-breakpoint-md - 1px) { @content; }
+  } @else if $breakpoint == lg {
+    @media (max-width: bp.$ds-breakpoint-lg - 1px) { @content; }
+  } @else if $breakpoint == xl {
+    @media (max-width: bp.$ds-breakpoint-xl - 1px) { @content; }
+  }
+}
